@@ -35,6 +35,9 @@ GRPO_Project_code.ipynb 파일 실행
 | **KL Beta** | 0.02 | Reference 모델로부터의 이탈 제어 |
 | **LoRA Rank / Alpha** | 32 / 64 | 효율적인 파라미터 업데이트 |
 
+## ⚙️ 모델 학습 과정 및 모델 파라미터
+https://drive.google.com/drive/folders/1AEi0bmsP6yhBaaIEfP3y3KZgKsfXTON9?usp=sharing
+
 ## 📖 참고 문헌 (References)
 - Shao, Z. et al. (2024). DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.
 - Schulman, J. et al. (2017). Proximal Policy Optimization Algorithms.
